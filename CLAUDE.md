@@ -41,7 +41,7 @@ Deterministic YAML-driven regression test runner for APIs, MCP servers, SQL, bas
 
 | Step | Command |
 |------|---------|
-| 1. Bump | `version` in `pyproject.toml` + `CHANGELOG.md` entry |
+| 1. Bump | `version` in `pyproject.toml`; the release notes go in the tag message, there is no `CHANGELOG.md` |
 | 2. Push main (free) | `git push origin main` |
 | 3. Tag == HEAD (operator-gated) | `git push origin v<x.y.z>` |
 | 4. Verify pipeline | `gh run watch` |
